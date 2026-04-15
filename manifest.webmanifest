@@ -1,0 +1,21 @@
+{
+  "name": "오늘 너야",
+  "short_name": "오늘너야",
+  "description": "수업용 랜덤 추첨 웹앱",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#ff4d6d",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='44' fill='%23ff4d6d'/><text x='50%25' y='58%25' font-size='96' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' fill='white'>너</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='112' fill='%23ff4d6d'/><text x='50%25' y='58%25' font-size='260' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' fill='white'>너</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
